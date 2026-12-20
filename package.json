@@ -1,0 +1,50 @@
+{
+  "name": "pomo-study-hub",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Persian-only (RTL) late-night study hub with Pomodoro/Stopwatch, Pulse Check anti-AFK, Jalali exams, shared calendar, leaderboard, and Supabase backend.",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://pomo-mocha.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MDaV05/POMO.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MDaV05/POMO/issues"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.app.json && tsc --noEmit -p tsconfig.node.json",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/vazirmatn": "^5.2.5",
+    "@supabase/supabase-js": "^2.49.1",
+    "date-fns": "^4.1.0",
+    "date-fns-jalali": "^4.1.0-0",
+    "lucide-react": "^0.487.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.4.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.15",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.2.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.0.12",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^26.0.0",
+    "tailwindcss": "^4.0.15",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.2",
+    "vitest": "^3.0.9"
+  }
+}

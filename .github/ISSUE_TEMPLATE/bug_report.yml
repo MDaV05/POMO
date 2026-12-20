@@ -1,0 +1,49 @@
+name: Bug report
+description: Report a reproducible bug in POMO
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A concise description of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Exact steps to trigger the issue.
+      placeholder: |
+        1. Go to '...'
+        2. Click '...'
+        3. See error
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Focus Timer / Pulse Check
+        - Auth / Invite Gate
+        - Lessons & Subjects
+        - Calendar
+        - Leaderboard / Incident Feed
+        - Notification Studio
+        - Profile / Avatars
+        - Admin Panel
+        - Supabase SQL / RLS
+        - Theme / RTL / Mobile Layout
+        - Other
+  - type: input
+    id: env
+    attributes:
+      label: Browser & environment
+      placeholder: e.g., Chrome 131 on Linux, desktop 1440px / mobile 390px, Dusk scene
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots or console errors
+      description: Do NOT paste real .env keys, invite codes, or private user emails.

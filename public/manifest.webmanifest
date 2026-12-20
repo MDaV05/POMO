@@ -1,0 +1,17 @@
+{
+  "name": "پومو",
+  "short_name": "پومو",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#120e10",
+  "theme_color": "#120e10",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
