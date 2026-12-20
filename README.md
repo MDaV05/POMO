@@ -56,12 +56,6 @@
 
 ---
 
-## Development & Self-Hosting
-
-Setup, local development, Vercel deployment, architecture, and project structure live in [`CONTRIBUTING.md`](CONTRIBUTING.md).
-
----
-
 ## Known Caveats & Free-Tier Limits
 
 - **Supabase free-tier pause:** Inactive free projects pause after **7 consecutive days of zero traffic**; resume manually from the Supabase Dashboard.
